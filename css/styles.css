@@ -1,0 +1,629 @@
+/*    <header>
+        <div>Limited Time Offer</div>
+        <h1>Happy Hour is Here</h1>
+        <p>Join us for the perfect afternoon pick-me-up. Enjoy artisan coffee paired with our freshly baked scones at unbeatable prices.</p>
+        <div class="header-buttons">
+            <button>Reserve Your Spot</button>
+            <button>View Menu</button>
+        </div>
+        <div class="header-info">
+            <div class="header-hours"></div>
+            <div class="header-location"></div>
+        </div>
+    </header>
+    */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+display: flex;
+width: 1784px;
+padding: 0 20px;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.page {
+    display: flex;
+    width: 1744px;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px; 
+}
+
+header {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    height: 600px;
+    padding: 128px 149px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    align-self: stretch;
+    border-radius: 0 0 16px 16px;
+    background: linear-gradient(90deg, rgba(123, 51, 6, 0.90) 0%, rgba(151, 60, 0, 0.80) 100%), url(../images/hero.jpg) lightgray 50% / cover no-repeat;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    flex: 1 0 0;
+}
+
+.header-badge {
+    display: flex;
+    padding: 2px 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px;
+    background: #FFB900;
+}
+
+.header-badge img {
+    width: 12px;
+    height: 12px;
+}
+
+.header-badge p {
+    color: #7B3306;
+    font-family: inter-variable;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+}
+
+header h1 {
+    color: #FFF;
+    font-family: inter-variable;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.312px;
+}
+
+.header-container > p {
+    width: 641px;
+    color: #FFFBEB;
+    font-family: inter-variable;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+.header-buttons {
+    display: flex;
+    width: 768px;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.header-buttons button:first-child {
+    display: flex;
+    padding: 16px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #FE9A00;
+    color: #FFF;
+    font-family: inter-variable;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 100% */
+    letter-spacing: -0.15px;
+}
+
+.header-buttons button:last-child {
+    display: flex;
+    padding: 16px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px;
+    border: 1px solid #FFF;
+    background: rgba(255, 255, 255, 0.10);
+    color: #FFF;
+    font-family: inter-variable;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 100% */
+    letter-spacing: -0.15px;
+}
+
+.header-info {
+    display: flex;
+    width: 768px;
+    height: 24px;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.header-hours, .header-location {
+    display: flex;
+    height: 24px;
+    align-items: center;
+    gap: 8px;
+    color: #FFF;
+
+    /* text */
+    font-family: inter-variable;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+.header-hours img, .header-location img {
+    width: 20px;
+    height: 20px;
+}
+
+/*
+    <section class="container">
+        <div class="container-badge">Special Offer</div>
+        <h2>The Perfect Pairing</h2>
+        <p>Indulge in our signature coffee selections and house-made scones, crafted fresh daily with the finest ingredients.</p>
+    </section>
+*/
+
+.container {
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+
+.container-badge {
+   display: flex;
+    width: 93.359px;
+    padding: 2px 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-radius: 8px;
+    border: 1px solid #FFD230;
+    background: #FEF3C6;
+    color: #7B3306;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 133.333% */
+}
+
+.container h2 {
+    color: #0A0A0A;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.312px;
+}
+
+.container p {
+    width: 656px;
+    color: #4A5565;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+/*
+    <section class="offer-cards">
+            <div class="offer-card">
+                <img>
+                <div class="card-content">
+                <div>
+                    <img>
+                    <h3>Artisan Coffee</h3>
+                </div>
+                <p>Choose from our selection of expertly crafted espresso drinks, pour-overs, and specialty lattes.</p>
+                <div class="offer-pricing">
+                    <p>$5.50</p>
+                    <p>$3.99</p>
+                </div>
+            </div>
+     </section>
+*/
+
+.offer-cards {
+    width: 961px;
+    height: 613px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 119px;
+}
+
+.offer-card {
+    display: flex;
+    width: 420px;
+    padding: 2px;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    border-radius: 14px;
+    border: 2px solid #FFF;
+    background: #FFF;
+    box-shadow: 0 2px 8px 4px rgba(0, 0, 0, 0.16);
+}
+
+.offer-card .coffee {
+    height: 369px;
+    align-self: stretch;
+    background: url(../images/card-coffee.png) lightgray 50% / cover no-repeat;
+}
+
+.offer-card .scones {
+    height: 369px;
+    align-self: stretch;
+    background: url(../images/card-scones.png) lightgray 50% / cover no-repeat;
+}
+
+.card-content {
+    display: flex;
+    padding: 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+
+.card-header {
+    display: flex;
+    height: 24px;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+    color: #0A0A0A;
+
+    /* h3 */
+    font-family: inter-variable, sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 120% */
+    letter-spacing: -0.312px;    
+}
+
+.card-content p {
+    align-self: stretch;
+    color: #4A5565;
+
+    /* body */
+    font-family: inter-variable, sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+.offer-pricing {
+    display: flex;
+    height: 24px;
+    align-items: flex-start;
+    gap: 8px;
+    align-self: stretch;
+}
+
+.offer-pricing p:first-child {
+    color: #99A1AF;
+    font-family: inter-variable, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 150% */
+    letter-spacing: -0.312px;
+    text-decoration-line: line-through;
+}
+
+.offer-pricing p:last-child {
+    color: #E17100;
+    font-family: inter-variable, sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 100% */
+    letter-spacing: -0.312px;
+}
+
+/* 
+       <section class="offer-combo">
+            <h3>Combo Deal</h3>
+            <p>Get both a coffee and a scone for just $5.99 during happy hour</p>
+            <div class="offer-pricing">
+                    <p>$9.50</p>
+                    <p>Save $3.51!</p>
+            </div>
+        </div>
+    </section>
+
+*/
+
+.offer-combo {
+    display: flex;
+    width: 864px;
+    height: 212px;
+    padding: 32px 0 32px 32px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    border-radius: 16px;
+    background: linear-gradient(90deg, #FE9A00 0%, #E17100 100%);
+}
+
+.offer-combo h3 {
+    color: #FFF;
+text-align: center;
+font-family: inter-variable, sans-serif;
+font-size: 48px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 50% */
+letter-spacing: -0.312px;
+}
+
+.offer-combo p {
+    color: #FFFBEB;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 150% */
+    letter-spacing: -0.312px;
+}
+
+.offer-combo .offer-pricing {
+    display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.offer-combo .offer-pricing p:first-child {
+color: #FEF3C6;
+text-align: center;
+font-family: inter-variable, sans-serif;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 150% */
+letter-spacing: -0.312px;
+text-decoration-line: line-through;
+}
+
+.offer-combo .offer-pricing p:last-child {
+        color: #FFF;
+text-align: center;
+font-family: inter-variable, sans-serif;
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 75% */
+letter-spacing: -0.312px;
+}
+
+/* 
+    <section class="about-us">
+        <h2>Why Happy Hour at Our Shop?</h2>
+        <div class="about-item-group">
+            <div class="about-item">
+                <img>
+                <h3>Premium Quality</h3>
+                <p>Single-origin beans roasted locally, brewed to perfection</p>
+            </div>
+        </div>
+    </section>
+*/
+
+.about-us {
+    display: flex;
+    width: 1444px;
+    padding: 24px 16px;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    border-radius: 16px;
+    background: #FFFBEB;
+}
+
+.about-us h2 {
+    color: #0A0A0A;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.312px;
+}
+
+.about-item-group {
+    display: grid;
+    width: 1024px;
+    height: 160px;
+    row-gap: 32px;
+    column-gap: 32px;
+    grid-template-rows: repeat(1, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-item:first-child {
+   flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 1; 
+}
+
+.about-item:nth-child(2) {
+    flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 1 / span 1;
+    grid-column: 2 / span 1; 
+}
+
+.about-item div {
+    display: flex;
+width: 64px;
+height: 64px;
+justify-content: center;
+align-items: center;
+border-radius: 33554400px;
+background: #FEE685;
+}
+
+.about-item h3 {
+    color: #0A0A0A;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 120% */
+    letter-spacing: -0.312px;
+}
+
+.about-item p {
+    width: 312px;
+    color: #4A5565;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+/*     <section class="cta">
+        <h2>Don't Miss Out</h2>
+        <p>Join us between 2PM and 5PM daily for the best coffee and scone deal in town. Your perfect afternoon awaits.</p>
+        <button>Visit Us Today</button>
+    </section>
+*/
+
+.cta {
+    display: flex;
+width: 864px;
+padding: 0 12px;
+flex-direction: column;
+align-items: center;
+gap: 24px;
+}
+
+.cta h2 {
+   align-self: stretch;
+   color: #0A0A0A;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.312px;
+}
+
+.cta p {
+    align-self: stretch;
+    color: #4A5565;
+    text-align: center;
+    font-family: inter-variable, sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+.cta button {
+    display: flex;
+padding: 16px 24px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 8px;
+background: #E17100;
+color: #FFF;
+font-family: inter-variable, sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 500;
+line-height: 20px; /* 100% */
+letter-spacing: -0.15px;
+}
+
+/*     <footer>
+        <p>The Daily Grind Coffee Shop</p>
+        <p>123 Main Street, Downtown | Open 7AM - 8PM Daily</p>
+    </footer>
+*/
+
+footer {
+    display: flex;
+width: 1536px;
+padding: 16px;
+flex-direction: column;
+align-items: center;
+gap: 8px;
+border-radius: 16px;
+background: #7B3306;
+}
+
+footer p:first-child {
+    color: #FEF3C6;
+text-align: center;
+
+/* h3 */
+font-family: inter-variable, sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 120% */
+letter-spacing: -0.312px;
+}
+
+footer p:last-child {
+    color: #FFD230;
+    text-align: center;
+
+    /* body */
+    font-family: inter-variable, sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    letter-spacing: -0.312px;
+}
+
+
