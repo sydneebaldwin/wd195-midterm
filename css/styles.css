@@ -21,7 +21,7 @@
 
 .main-container {
 display: flex;
-width: 1784px;
+/*width: 1784px; */
 padding: 0 20px;
 flex-direction: column;
 justify-content: center;
@@ -30,7 +30,7 @@ align-items: center;
 
 .page {
     display: flex;
-    width: 1744px;
+    /* width: 1744px; */
     flex-direction: column;
     align-items: center;
     gap: 80px; 
@@ -41,7 +41,7 @@ header {
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
-    height: 600px;
+    /* height: 600px; */
     padding: 128px 149px;
     flex-direction: column;
     align-items: flex-start;
@@ -95,7 +95,7 @@ header h1 {
 }
 
 .header-container > p {
-    width: 641px;
+    width: 50%;
     color: #FFFBEB;
     font-family: inter-variable;
     font-size: 18px;
@@ -107,7 +107,7 @@ header h1 {
 
 .header-buttons {
     display: flex;
-    width: 768px;
+    width: 50%;
     align-items: flex-start;
     gap: 24px;
 }
@@ -150,7 +150,7 @@ header h1 {
 
 .header-info {
     display: flex;
-    width: 768px;
+    width: 50%;
     height: 24px;
     align-items: flex-start;
     gap: 24px;
@@ -195,7 +195,7 @@ header h1 {
 
 .container-badge {
    display: flex;
-    width: 93.359px;
+    width: 10%;
     padding: 2px 8px;
     justify-content: center;
     align-items: center;
@@ -224,7 +224,7 @@ header h1 {
 }
 
 .container p {
-    width: 656px;
+    width: 50%;
     color: #4A5565;
     text-align: center;
     font-family: inter-variable, sans-serif;
@@ -254,18 +254,18 @@ header h1 {
 */
 
 .offer-cards {
-    width: 961px;
+    width: 70%;
     height: 613px;
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
     align-items: center;
-    gap: 119px;
+    gap: 119px; 
 }
 
 .offer-card {
     display: flex;
-    width: 420px;
+    width: 40%;
     padding: 2px;
     flex-direction: column;
     align-items: center;
@@ -313,6 +313,11 @@ header h1 {
     font-weight: 400;
     line-height: 24px; /* 120% */
     letter-spacing: -0.312px;    
+}
+
+.card-header .icon {
+    width: 20px;
+    height: 20px;
 }
 
 .card-content p {
@@ -372,9 +377,9 @@ header h1 {
 
 .offer-combo {
     display: flex;
-    width: 864px;
+    width: 65%;
     height: 212px;
-    padding: 32px 0 32px 32px;
+    padding: 32px;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -449,7 +454,7 @@ letter-spacing: -0.312px;
 
 .about-us {
     display: flex;
-    width: 1444px;
+    width: 100%;
     padding: 24px 16px;
     flex-direction: column;
     align-items: center;
@@ -471,7 +476,7 @@ letter-spacing: -0.312px;
 
 .about-item-group {
     display: grid;
-    width: 1024px;
+    width: 90%;
     height: 160px;
     row-gap: 32px;
     column-gap: 32px;
@@ -493,6 +498,20 @@ letter-spacing: -0.312px;
     grid-column: 2 / span 1; 
 }
 
+.about-item:last-child {
+    flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 1 / span 1;
+    grid-column: 3 / span 1; 
+}
+
+.about-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+} 
+
 .about-item div {
     display: flex;
 width: 64px;
@@ -501,6 +520,11 @@ justify-content: center;
 align-items: center;
 border-radius: 33554400px;
 background: #FEE685;
+}
+
+.about-item div img {
+    width: 32px;
+    height: 32px;
 }
 
 .about-item h3 {
@@ -515,7 +539,7 @@ background: #FEE685;
 }
 
 .about-item p {
-    width: 312px;
+    width: 75%;
     color: #4A5565;
     text-align: center;
     font-family: inter-variable, sans-serif;
@@ -535,7 +559,7 @@ background: #FEE685;
 
 .cta {
     display: flex;
-width: 864px;
+width: 65%;
 padding: 0 12px;
 flex-direction: column;
 align-items: center;
@@ -572,6 +596,7 @@ padding: 16px 24px;
 justify-content: center;
 align-items: center;
 gap: 10px;
+border: none;
 border-radius: 8px;
 background: #E17100;
 color: #FFF;
@@ -590,8 +615,8 @@ letter-spacing: -0.15px;
 */
 
 footer {
-    display: flex;
-width: 1536px;
+display: flex;
+width: 90%;
 padding: 16px;
 flex-direction: column;
 align-items: center;
@@ -626,4 +651,131 @@ footer p:last-child {
     letter-spacing: -0.312px;
 }
 
+@media all and (max-width: 768px) {
+    .main-container {
+        padding: 0;
+    }
 
+    .page {
+        padding: 0;
+    }
+
+    header {
+    padding: 80px;
+    width: 100%;
+    }
+
+    header h1, .header-container > p {
+    font-size: 16px;
+    width: 100%;
+}
+
+.header-buttons {
+    width: 100%;
+    flex-flow: column;
+}
+
+.header-buttons button:first-child, .header-buttons button:last-child {
+    font-size: 14px;
+    width: 100%;
+}
+
+.header-info {
+    width: 100%;
+    flex-flow: column;
+}
+
+.container-badge {
+    width: 30%;
+}
+
+.container h2 {
+    font-size: 24px;
+}
+
+.container p {
+    font-size: 16px;
+    width: 100%;
+}
+
+.offer-cards {
+    width: 100%;
+    padding: 80px 16px;
+    flex-flow: column;
+    height: auto;
+}
+
+.offer-card {
+    width: 100%;
+}
+
+.offer-combo {
+    width: 90%;
+}
+
+.offer-combo h3 {
+    font-size: 24px;
+}
+
+.offer-combo p {
+    font-size: 16px;
+}
+
+.offer-combo .offer-pricing p:first-child, .offer-combo .offer-pricing p:last-child {
+    font-size: 16px;
+}
+
+.about-item-group {
+    width: 100%;
+    height: auto;
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.about-item:first-child {
+   flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 3; 
+}
+
+.about-item:nth-child(2) {
+    flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 2 / span 1;
+    grid-column: 1 / span 3; 
+}
+
+.about-item:last-child {
+    flex: 1 0 0;
+    align-self: stretch;
+    grid-row: 3 / span 1;
+    grid-column: 1 / span 3; 
+}
+
+.about-us h2, .about-item h3, .about-item p {
+    font-size: 16px;
+}
+
+.cta {
+    width: 90%;
+}
+
+.cta h2, .cta p {
+    font-size: 16px;
+}
+
+.cta button {
+    font-size: 14px;
+    padding: 10px 24px;
+}
+
+footer {
+    width: 100%;
+    border-radius: 0;
+}
+
+footer p:first-child, footer p:last-child {
+    font-size: 16px;
+}
+}
